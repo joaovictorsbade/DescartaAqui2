@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  builder:
+    build: .
+    container_name: descartaaqui_builder
+    volumes:
+
+      - ./app/build/outputs:/app/app/build/outputs
+    command: ./gradlew assembleDebug

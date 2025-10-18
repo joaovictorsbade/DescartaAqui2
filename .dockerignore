@@ -1,0 +1,17 @@
+# Pastas de build do Gradle
+/build
+/app/build
+
+# Configurações de IDE
+/.idea
+*.iml
+.gradle
+/local.properties
+
+# Cache e logs
+/.gradle
+/captures
+*.log
+
+# Outros arquivos desnecessários
+.DS_Store
